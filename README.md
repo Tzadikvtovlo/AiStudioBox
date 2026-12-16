@@ -1,11 +1,33 @@
+<div dir="rtl">
+
 # AiStudioBox
 
-סקריפט [Tampermonkey](https://www.tampermonkey.net/) לשיפור הממשק של [AiStudio](https://AiStudio.google.com/app/).
+תוסף משתמש (**Tampermonkey / Violentmonkey**) המשדרג את סביבת הקוד ב-**[Google AI Studio](https://aistudio.google.com/app/)**: צמצום חכם של בלוקי קוד עם מצבי פעולה, מסגרת חיווי לסיום כתיבה, זיהוי ועריכת שמות קבצים והורדות קבוצתיות.
 
-להתקנת הסקריפט החדש שמצמצם אוטומטי בלוקי קוד, מוסיף כפתור הורדת כל קבצי ההודעה, כפתור הורדת כל קבצי השיחה, ומוריד את קבצי הקוד בשם המקורי, ומסגרת צבעונית לסימון גמר כתיבת הבלוק:
+## התקנה מהירה
 
-https://github.com/Tzadikvtovlo/AiStudioBox/raw/refs/heads/main/AiStudioBox.user.js
+1. ודאו שמותקן בדפדפן תוסף ניהול סקריפטים ([Tampermonkey](https://www.tampermonkey.net/) או [Violentmonkey](https://violentmonkey.github.io/)).
+2. לחצו על הקישור הבא להתקנה ישירה:
 
-להתקנת הסקריפט הישן שמוסיף כפתור ייעודי שמתכווץ אוטומטי בלבד:
+👉 **[להתקנת AiStudioBox (גרסה 2.7)](https://github.com/Tzadikvtovlo/AiStudioBox/raw/refs/heads/main/AiStudioBox.user.js)**
 
-https://github.com/Tzadikvtovlo/AiStudioBox/raw/refs/heads/main/t/Tampermonkey.user.js
+> התוסף תומך בעדכונים אוטומטיים ישירות מהמאגר (`@updateURL`).
+
+## יכולות עיקריות
+
+- **צמצום חכם עם שני מצבים:** שליטה מרכזית למעבר בין צמצום חי תוך כדי כתיבה (`live`) לבין צמצום אוטומטי רק בסיום הכתיבה (`finished`), עם שמירת ההעדפה בדפדפן ואייקוני רשימה דינמיים.
+- **מסגרת זוהרת לחיווי סטטוס:** מסגרת אדומה פועמת בזמן הזרמת הקוד, המשתנה לירוקה בסיום כתיבת הבלוק.
+- **זיהוי ועריכת שם קובץ בטולטיפ:** חילוץ שם הקובץ אוטומטית מהקוד, כולל אפשרות שינוי שם מותאם אישית בחלונית Tooltip אינטראקטיבית לפני ההורדה.
+- **הורדת קבצים וספירה דינמית:** הורדת קובץ בודד בשמו המקורי, הורדה מרוכזת של כל קבצי ההודעה, וספירה מלאה של הקבצים בשיחה עם חיווי אישור (`✓`).
+
+## גרסה ישנה (צמצום בלבד)
+
+להתקנת הגרסה הבסיסית המוסיפה צמצום אוטומטי בלבד (v0.9):
+
+- [`t/Tampermonkey.user.js`](https://github.com/Tzadikvtovlo/AiStudioBox/raw/refs/heads/main/t/Tampermonkey.user.js)
+
+## רישיון
+
+הסקריפט מופץ תחת רישיון **שימוש אישי פרטי בלבד** (זמני וניתן לביטול) – כל הזכויות שמורות ל-**Tzadikvtovlo**, ללא הרשאה להעתיק, לשנות או להפיץ מחדש. לפרטים המלאים ראו את קובץ [LICENSE](LICENSE).
+
+</div>
